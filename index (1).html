@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>WisataCoeg!😱- (Gelora Bung Karno)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0a7cff;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    nav {
+      background: #055bb5;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      position: relative;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: yellow;
+      left: 0;
+      bottom: -5px;
+      transition: 0.3s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      padding: 20px;
+      animation: fadeIn 0.8s ease;
+    }
+
+    section {
+      background: white;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #0a7cff;
+    }
+
+    img {
+      width: 100%;
+      max-width: 700px;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+
+    iframe, video {
+      width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    a.maps {
+      display: inline-block;
+      margin-top: 10px;
+      color: #0a7cff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>WisataChuy</h1>
+  <p>Stadion Gelora Bung Karno - Jakarta</p>
+</header>
+
+<nav>
+  <a href="#tentang">Tentang</a>
+  <a href="#foto">Foto</a>
+  <a href="#video">Video</a>
+  <a href="#lokasi">Lokasi</a>
+</nav>
+
+<main>
+
+  <section id="tentang">
+    <h2>Tentang GBK</h2>
+    <p>
+      Gelora Bung Karno (GBK) adalah kompleks olahraga terbesar di Indonesia
+      yang terletak di Jakarta. Tempat ini sering digunakan untuk olahraga,
+      konser, dan kegiatan nasional.
+    </p>
+  </section>
+
+  <section id="foto">
+    <h2>Foto Stadion</h2>
+
+    <img src="https://statik.tempo.co/data/2022/03/15/id_1095374/1095374_720.jpg"
+         alt="Stadion Gelora Bung Karno Tampak Luar">
+
+    <img src="https://statik.tempo.co/data/2023/06/19/id_1213280/1213280_720.jpg"
+         alt="Stadion Gelora Bung Karno Tampak Dalam">
+  </section>
+
+  <section id="video">
+    <h2>Video Suasana GBK</h2>
+
+    <!-- VIDEO YOUTUBE -->
+    <iframe
+      height="315"
+      src="https://www.youtube.com/embed/8F_Mk5jUj3o"
+      title="Video Stadion Gelora Bung Karno"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+
+    <!-- JIKA MAU VIDEO FILE MP4 (OPSIONAL) -->
+    <!--
+    <video controls>
+      <source src="gbk.mp4" type="video/mp4">
+      Browser kamu tidak mendukung video.
+    </video>
+    -->
+  </section>
+
+  <section id="lokasi">
+    <h2>Lokasi</h2>
+    <p>
+      Jl. Pintu Satu Senayan, Gelora, Tanah Abang, Jakarta Pusat
+    </p>
+
+    <a class="maps"
+       href="https://maps.app.goo.gl/2e1p7msQtZcuZuk27"
+       target="_blank">
+      📍 Lihat Lokasi GBK di Google Maps
+    </a>
+
+    <iframe
+      src="https://www.google.com/maps?q=Gelora+Bung+Karno&output=embed"
+      height="300"
+      style="border:0; margin-top:15px;"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 WisataChuy | Tugas HTML Web</p>
+</footer>
+
+</body>
+</html>
